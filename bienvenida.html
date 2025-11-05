@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bienvenida</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='hoja.css') }}">
+</head>
+<body style="text-align:center; margin-top:100px;">
+    <h1>Bienvenido/a, {{ usuario }} </h1>
+    <p>Has iniciado sesión correctamente.</p>
+
+    <form method="POST" action="/logout">
+        <button type="submit">Cerrar sesión</button>
+    </form>
+</body>
+</html>
